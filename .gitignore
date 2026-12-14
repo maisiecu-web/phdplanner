@@ -1,0 +1,6 @@
+# Never publish the unlocked portal, the lock tool or backups.
+portal.html
+lock.html
+*.json
+*backup*
+.DS_Store
